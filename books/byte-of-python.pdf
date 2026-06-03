@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+
+<html  dir="ltr" lang="pt-br" xml:lang="pt-br">
+<head>
+    <title>Notar | e-Disciplinas</title>
+    <link rel="shortcut icon" href="https://edisciplinas.usp.br/theme/image.php/edis/theme/1780476748/favicon" />
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<meta name="keywords" content="moodle, Notar | e-Disciplinas" />
+<link rel="stylesheet" type="text/css" href="https://edisciplinas.usp.br/theme/yui_combo.php?3.18.1/cssreset/cssreset-min.css&amp;3.18.1/cssfonts/cssfonts-min.css&amp;3.18.1/cssgrids/cssgrids-min.css&amp;3.18.1/cssbase/cssbase-min.css" /><link rel="stylesheet" type="text/css" href="https://edisciplinas.usp.br/theme/yui_combo.php?rollup/3.18.1/yui-moodlesimple-min.css" /><script id="firstthemesheet" type="text/css">/** Required in order to fix style inclusion problems in IE with YUI **/</script><link rel="stylesheet" type="text/css" href="https://edisciplinas.usp.br/theme/styles.php/edis/1780476748_1776708546/all" />
+<script>
+//<![CDATA[
+var M = {}; M.yui = {};
+M.pageloadstarttime = new Date();
+M.cfg = {"wwwroot":"https:\/\/edisciplinas.usp.br","homeurl":{},"sesskey":"8SqptSie7y","sessiontimeout":"28800","sessiontimeoutwarning":"1200","themerev":"1780476748","slasharguments":1,"theme":"edis","iconsystemmodule":"core\/icon_system_fontawesome","jsrev":"1780476748","admin":"admin","svgicons":true,"usertimezone":"Am\u00e9rica\/S\u00e3o_Paulo","language":"pt_br","courseId":1,"courseContextId":2,"contextid":1,"contextInstanceId":0,"langrev":1780476748,"templaterev":"1780476748","siteId":1};var yui1ConfigFn = function(me) {if(/-skin|reset|fonts|grids|base/.test(me.name)){me.type='css';me.path=me.path.replace(/\.js/,'.css');me.path=me.path.replace(/\/yui2-skin/,'/assets/skins/sam/yui2-skin')}};
+var yui2ConfigFn = function(me) {var parts=me.name.replace(/^moodle-/,'').split('-'),component=parts.shift(),module=parts[0],min='-min';if(/-(skin|core)$/.test(me.name)){parts.pop();me.type='css';min=''}
+if(module){var filename=parts.join('-');me.path=component+'/'+module+'/'+filename+min+'.'+me.type}else{me.path=component+'/'+component+'.'+me.type}};
+YUI_config = {"debug":false,"base":"https:\/\/edisciplinas.usp.br\/lib\/yuilib\/3.18.1\/","comboBase":"https:\/\/edisciplinas.usp.br\/theme\/yui_combo.php?","combine":true,"filter":null,"insertBefore":"firstthemesheet","groups":{"yui2":{"base":"https:\/\/edisciplinas.usp.br\/lib\/yuilib\/2in3\/2.9.0\/build\/","comboBase":"https:\/\/edisciplinas.usp.br\/theme\/yui_combo.php?","combine":true,"ext":false,"root":"2in3\/2.9.0\/build\/","patterns":{"yui2-":{"group":"yui2","configFn":yui1ConfigFn}}},"moodle":{"name":"moodle","base":"https:\/\/edisciplinas.usp.br\/theme\/yui_combo.php?m\/1780476748\/","combine":true,"comboBase":"https:\/\/edisciplinas.usp.br\/theme\/yui_combo.php?","ext":false,"root":"m\/1780476748\/","patterns":{"moodle-":{"group":"moodle","configFn":yui2ConfigFn}},"filter":null,"modules":{"moodle-core-actionmenu":{"requires":["base","event","node-event-simulate"]},"moodle-core-maintenancemodetimer":{"requires":["base","node"]},"moodle-core-notification":{"requires":["moodle-core-notification-dialogue","moodle-core-notification-alert","moodle-core-notification-confirm","moodle-core-notification-exception","moodle-core-notification-ajaxexception"]},"moodle-core-notification-dialogue":{"requires":["base","node","panel","escape","event-key","dd-plugin","moodle-core-widget-focusafterclose","moodle-core-lockscroll"]},"moodle-core-notification-alert":{"requires":["moodle-core-notification-dialogue"]},"moodle-core-notification-confirm":{"requires":["moodle-core-notification-dialogue"]},"moodle-core-notification-exception":{"requires":["moodle-core-notification-dialogue"]},"moodle-core-notification-ajaxexception":{"requires":["moodle-core-notification-dialogue"]},"moodle-core-handlebars":{"condition":{"trigger":"handlebars","when":"after"}},"moodle-core-chooserdialogue":{"requires":["base","panel","moodle-core-notification"]},"moodle-core-blocks":{"requires":["base","node","io","dom","dd","dd-scroll","moodle-core-dragdrop","moodle-core-notification"]},"moodle-core-lockscroll":{"requires":["plugin","base-build"]},"moodle-core-event":{"requires":["event-custom"]},"moodle-core-dragdrop":{"requires":["base","node","io","dom","dd","event-key","event-focus","moodle-core-notification"]},"moodle-core_availability-form":{"requires":["base","node","event","event-delegate","panel","moodle-core-notification-dialogue","json"]},"moodle-backup-backupselectall":{"requires":["node","event","node-event-simulate","anim"]},"moodle-course-util":{"requires":["node"],"use":["moodle-course-util-base"],"submodules":{"moodle-course-util-base":{},"moodle-course-util-section":{"requires":["node","moodle-course-util-base"]},"moodle-course-util-cm":{"requires":["node","moodle-course-util-base"]}}},"moodle-course-management":{"requires":["base","node","io-base","moodle-core-notification-exception","json-parse","dd-constrain","dd-proxy","dd-drop","dd-delegate","node-event-delegate"]},"moodle-course-categoryexpander":{"requires":["node","event-key"]},"moodle-course-dragdrop":{"requires":["base","node","io","dom","dd","dd-scroll","moodle-core-dragdrop","moodle-core-notification","moodle-course-coursebase","moodle-course-util"]},"moodle-form-shortforms":{"requires":["node","base","selector-css3","moodle-core-event"]},"moodle-form-dateselector":{"requires":["base","node","overlay","calendar"]},"moodle-question-chooser":{"requires":["moodle-core-chooserdialogue"]},"moodle-question-searchform":{"requires":["base","node"]},"moodle-availability_completion-form":{"requires":["base","node","event","moodle-core_availability-form"]},"moodle-availability_date-form":{"requires":["base","node","event","io","moodle-core_availability-form"]},"moodle-availability_grade-form":{"requires":["base","node","event","moodle-core_availability-form"]},"moodle-availability_group-form":{"requires":["base","node","event","moodle-core_availability-form"]},"moodle-availability_grouping-form":{"requires":["base","node","event","moodle-core_availability-form"]},"moodle-availability_language-form":{"requires":["base","node","event","node-event-simulate","moodle-core_availability-form"]},"moodle-availability_profile-form":{"requires":["base","node","event","moodle-core_availability-form"]},"moodle-availability_sectioncompleted-form":{"requires":["base","node","event","moodle-core_availability-form"]},"moodle-availability_xp-form":{"requires":["base","node","event","handlebars","moodle-core_availability-form"]},"moodle-mod_assign-history":{"requires":["node","transition"]},"moodle-mod_attendance-groupfilter":{"requires":["base","node"]},"moodle-mod_checklist-linkselect":{"requires":["node","event-valuechange"]},"moodle-mod_dialogue-clickredirector":{"requires":["base","node","json-parse","clickredirector","clickredirector-filters","clickredirector-highlighters","event","event-key"]},"moodle-mod_offlinequiz-util":{"requires":["node"],"use":["moodle-mod_offlinequiz-util-base"],"submodules":{"moodle-mod_offlinequiz-util-base":{},"moodle-mod_offlinequiz-util-slot":{"requires":["node","moodle-mod_offlinequiz-util-base"]},"moodle-mod_offlinequiz-util-page":{"requires":["node","moodle-mod_offlinequiz-util-base"]}}},"moodle-mod_offlinequiz-randomquestion":{"requires":["base","event","node","io","moodle-core-notification-dialogue"]},"moodle-mod_offlinequiz-modform":{"requires":["base","node","event"]},"moodle-mod_offlinequiz-toolboxes":{"requires":["base","node","event","event-key","io","moodle-mod_offlinequiz-offlinequizbase","moodle-mod_offlinequiz-util-slot","moodle-core-notification-ajaxexception"]},"moodle-mod_offlinequiz-repaginate":{"requires":["base","event","node","io","moodle-core-notification-dialogue"]},"moodle-mod_offlinequiz-offlinequizbase":{"requires":["base","node"]},"moodle-mod_offlinequiz-dragdrop":{"requires":["base","node","io","dom","dd","dd-scroll","moodle-core-dragdrop","moodle-core-notification","moodle-mod_offlinequiz-offlinequizbase","moodle-mod_offlinequiz-util-base","moodle-mod_offlinequiz-util-page","moodle-mod_offlinequiz-util-slot","moodle-course-util"]},"moodle-mod_offlinequiz-questionchooser":{"requires":["moodle-core-chooserdialogue","moodle-mod_offlinequiz-util","querystring-parse"]},"moodle-mod_offlinequiz-autosave":{"requires":["base","node","event","event-valuechange","node-event-delegate","io-form"]},"moodle-mod_oublog-tagselector":{"requires":["base","node","autocomplete","autocomplete-filters","autocomplete-highlighters"]},"moodle-mod_oublog-savecheck":{"requires":["base","node","io","panel","moodle-core-notification-alert"]},"moodle-mod_quiz-util":{"requires":["node","moodle-core-actionmenu"],"use":["moodle-mod_quiz-util-base"],"submodules":{"moodle-mod_quiz-util-base":{},"moodle-mod_quiz-util-slot":{"requires":["node","moodle-mod_quiz-util-base"]},"moodle-mod_quiz-util-page":{"requires":["node","moodle-mod_quiz-util-base"]}}},"moodle-mod_quiz-modform":{"requires":["base","node","event"]},"moodle-mod_quiz-quizbase":{"requires":["base","node"]},"moodle-mod_quiz-toolboxes":{"requires":["base","node","event","event-key","io","moodle-mod_quiz-quizbase","moodle-mod_quiz-util-slot","moodle-core-notification-ajaxexception"]},"moodle-mod_quiz-dragdrop":{"requires":["base","node","io","dom","dd","dd-scroll","moodle-core-dragdrop","moodle-core-notification","moodle-mod_quiz-quizbase","moodle-mod_quiz-util-base","moodle-mod_quiz-util-page","moodle-mod_quiz-util-slot","moodle-course-util"]},"moodle-mod_quiz-questionchooser":{"requires":["moodle-core-chooserdialogue","moodle-mod_quiz-util","querystring-parse"]},"moodle-mod_quiz-autosave":{"requires":["base","node","event","event-valuechange","node-event-delegate","io-form","datatype-date-format"]},"moodle-mod_scheduler-studentlist":{"requires":["base","node","event","io"]},"moodle-mod_scheduler-saveseen":{"requires":["base","node","event"]},"moodle-mod_scheduler-delselected":{"requires":["base","node","event"]},"moodle-message_airnotifier-toolboxes":{"requires":["base","node","io"]},"moodle-block_workflow-userinfo":{"requires":["base","event","node","io"]},"moodle-block_workflow-comments":{"requires":["base","overlay","moodle-core-formautosubmit","moodle-core-notification"]},"moodle-block_workflow-todolist":{"requires":["base","node","event"]},"moodle-block_xp-rulepicker":{"requires":["base","node","handlebars","moodle-core-notification-dialogue"]},"moodle-block_xp-notification":{"requires":["base","node","handlebars","button-plugin","moodle-core-notification-dialogue"]},"moodle-block_xp-filters":{"requires":["base","node","moodle-core-dragdrop","moodle-core-notification-confirm","moodle-block_xp-rulepicker"]},"moodle-editor_atto-editor":{"requires":["node","transition","io","overlay","escape","event","event-simulate","event-custom","node-event-html5","node-event-simulate","yui-throttle","moodle-core-notification-dialogue","moodle-editor_atto-rangy","handlebars","timers","querystring-stringify"]},"moodle-editor_atto-plugin":{"requires":["node","base","escape","event","event-outside","handlebars","event-custom","timers","moodle-editor_atto-menu"]},"moodle-editor_atto-menu":{"requires":["moodle-core-notification-dialogue","node","event","event-custom"]},"moodle-editor_atto-rangy":{"requires":[]},"moodle-report_eventlist-eventfilter":{"requires":["base","event","node","node-event-delegate","datatable","autocomplete","autocomplete-filters"]},"moodle-report_loglive-fetchlogs":{"requires":["base","event","node","io","node-event-delegate"]},"moodle-gradereport_history-userselector":{"requires":["escape","event-delegate","event-key","handlebars","io-base","json-parse","moodle-core-notification-dialogue"]},"moodle-qbank_editquestion-chooser":{"requires":["moodle-core-chooserdialogue"]},"moodle-tool_lp-dragdrop-reorder":{"requires":["moodle-core-dragdrop"]},"moodle-assignfeedback_editpdf-editor":{"requires":["base","event","node","io","graphics","json","event-move","event-resize","transition","querystring-stringify-simple","moodle-core-notification-dialog","moodle-core-notification-alert","moodle-core-notification-warning","moodle-core-notification-exception","moodle-core-notification-ajaxexception"]},"moodle-atto_accessibilitychecker-button":{"requires":["color-base","moodle-editor_atto-plugin"]},"moodle-atto_accessibilityhelper-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_align-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_bold-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_charmap-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_chemistry-button":{"requires":["moodle-editor_atto-plugin","moodle-core-event","io","event-valuechange","tabview","array-extras"]},"moodle-atto_clear-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_collapse-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_count-button":{"requires":["io","json-parse","moodle-editor_atto-plugin"]},"moodle-atto_embedquestion-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_emojipicker-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_emoticon-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_equation-button":{"requires":["moodle-editor_atto-plugin","moodle-core-event","io","event-valuechange","tabview","array-extras"]},"moodle-atto_fullscreen-button":{"requires":["event-resize","moodle-editor_atto-plugin"]},"moodle-atto_generico-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_h5p-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_html-beautify":{},"moodle-atto_html-button":{"requires":["promise","moodle-editor_atto-plugin","moodle-atto_html-beautify","moodle-atto_html-codemirror","event-valuechange"]},"moodle-atto_html-codemirror":{"requires":["moodle-atto_html-codemirror-skin"]},"moodle-atto_htmlplus-beautify":{},"moodle-atto_htmlplus-button":{"requires":["moodle-editor_atto-plugin","moodle-atto_htmlplus-beautify","moodle-atto_htmlplus-codemirror","event-valuechange"]},"moodle-atto_htmlplus-codemirror":{"requires":["moodle-atto_htmlplus-codemirror-skin"]},"moodle-atto_image-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_imagedragdrop-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_indent-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_italic-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_link-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_managefiles-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_managefiles-usedfiles":{"requires":["node","escape"]},"moodle-atto_media-button":{"requires":["moodle-editor_atto-plugin","moodle-form-shortforms"]},"moodle-atto_multilang2-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_noautolink-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_orderedlist-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_recordrtc-button":{"requires":["moodle-editor_atto-plugin","moodle-atto_recordrtc-recording"]},"moodle-atto_recordrtc-recording":{"requires":["moodle-atto_recordrtc-button"]},"moodle-atto_rtl-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_strike-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_styles-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_subscript-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_superscript-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_table-button":{"requires":["moodle-editor_atto-plugin","moodle-editor_atto-menu","event","event-valuechange"]},"moodle-atto_title-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_underline-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_undo-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_unorderedlist-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_wordimport-button":{"requires":["moodle-editor_atto-plugin"]}}},"gallery":{"name":"gallery","base":"https:\/\/edisciplinas.usp.br\/lib\/yuilib\/gallery\/","combine":true,"comboBase":"https:\/\/edisciplinas.usp.br\/theme\/yui_combo.php?","ext":false,"root":"gallery\/1780476748\/","patterns":{"gallery-":{"group":"gallery"}}}},"modules":{"core_filepicker":{"name":"core_filepicker","fullpath":"https:\/\/edisciplinas.usp.br\/lib\/javascript.php\/1780476748\/repository\/filepicker.js","requires":["base","node","node-event-simulate","json","async-queue","io-base","io-upload-iframe","io-form","yui2-treeview","panel","cookie","datatable","datatable-sort","resize-plugin","dd-plugin","escape","moodle-core_filepicker","moodle-core-notification-dialogue"]},"core_comment":{"name":"core_comment","fullpath":"https:\/\/edisciplinas.usp.br\/lib\/javascript.php\/1780476748\/comment\/comment.js","requires":["base","io-base","node","json","yui2-animation","overlay","escape"]}},"logInclude":[],"logExclude":[],"logLevel":null};
+M.yui.loader = {modules: {}};
+
+//]]>
+</script>
+
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-1188041-3', 'auto');
+  ga('send', 'pageview');
+
+</script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-J73RVF6QGR"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-J73RVF6QGR');
+</script>
+<style>
+.mediaplugin, .mediaplugin video {
+    width: 100%;
+    max-width: 100%;
+    min-width: 480px;
+}
+</style>
+
+<style>
+/* Multitopics Course Format */
+/* Page */
+body.format-multitopic div#page {
+    max-width: 1680px;
+}
+
+/* Course Header */
+body.format-multitopic div#course-header > div#course-header-banner {
+    max-width: none;  /* Needed on LTD server? */
+    background-size: cover;
+}
+body.format-multitopic div#course-header > div#course-header-banner > div#course-header-banner-text {
+    padding: 15px;
+    font-size: xx-large;
+    color: #222;
+    background: rgba(255,255,255,0.15);
+}
+body.format-multitopic div#course-header > p#course-header-banner_attribution {
+    text-align: right;
+    margin: 0;
+    font-size: xx-small;
+}
+
+body.format-multitopic p#course-header-banner_attribution {visibility:hidden !important;}
+
+
+body.format-multitopic .nav .icon, .nav-item .icon, .dropdown-toggle::after {
+    filter: none;
+}
+
+/* Generic Section */
+body.format-multitopic ul.sections li.section {
+    width: 100%;
+    height: auto;
+    position: initial !important; /* stylelint-disable-line declaration-no-important */
+    visibility: inherit;
+    margin-bottom: 1rem;
+}
+body.format-multitopic ul.sections li.section .content {
+    display: block;
+}
+body.format-multitopic ul.sections li.section .content .sectionname {
+    background: #eee;
+    padding: 5px;
+    margin-bottom: 0;
+    font-size: large;
+}
+body.format-multitopic ul.sections li.section:not(.hidden) .content .sectionname {
+    color: #000;
+}
+body.format-multitopic ul.sections li.section:not(.hidden) .content .sectionname a {
+    color: #000;
+}
+body.format-multitopic ul.sections li.section .content .sectionname .section_subtitle {
+    font-size: small;
+}
+body.format-multitopic ul.sections li.section .summary {
+    padding: 1rem;
+}
+body.format-multitopic ul.sections li.section .summary .section_image_holder {
+    text-align: right;
+}
+body.format-multitopic ul.sections li.section .section_image_holder {
+    float: right;
+    width: 240px;
+    font-size: xx-small;
+}
+body.format-multitopic ul.sections li.section .section_image_holder img {
+    width: 240px;
+    height: 180px;
+    object-fit: cover;
+}
+
+/* Section Anchor Jump Fix */
+body.format-multitopic ul.sections li.section::before {
+    display: block;
+    content: " ";
+    margin-top: -100px;
+    height: 100px;
+    visibility: hidden;
+    pointer-events: none;
+    position: initial;
+}
+body.format-multitopic ul.sections li.section {
+    background: none;
+}
+
+/* Page Section */
+body.format-multitopic ul.sections li.section.section-page .content .sectionname {
+    background: url("[page_heading_background]");
+    padding: 30px;
+    font-size: x-large;
+}
+
+/* Topic Section */
+body.format-multitopic ul.sections li.section.section-topic {
+    margin-left: 1rem;
+    margin-right: 1rem;
+}
+
+/* Current Section */
+body.format-multitopic ul.sections li.section.current .content h3 {
+    border-left: #06c 2px solid;
+}
+
+/* Timed Topic Section */
+body.format-multitopic ul.sections li.section.section-topic-timed .content .sectionname {
+    background: linear-gradient(to right, #7ce, #7bb);
+}
+body.format-multitopic ul.sections li.section.section-topic-timed:not(.hidden) .content .sectionname {
+    color: #fff;
+}
+body.format-multitopic ul.sections li.section.section-topic-timed:not(.hidden) .content .sectionname a {
+    color: #fff;
+}
+body.format-multitopic ul.sections li.section.section-topic-timed .content .section_availability {
+    background: #eee;
+}
+body.format-multitopic ul.sections li.section.section-topic-timed .content .summary {
+    background: #eee;
+}
+
+/* Hidden Section */
+body.format-multitopic ul.sections li.section.hidden .content .sectionname {
+    color: #868e96;
+}
+body.format-multitopic ul.sections li.section.hidden .content .sectionname a {
+    color: #868e96;
+}
+</style>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body  id="page-pluginfile" class="format-site  dir-ltr lang-pt_br yui-skin-sam yui3-skin-sam edisciplinas-usp-br pagelayout-base course-1 context-1 theme drawer-open-left">
+
+<div id="page-wrapper" class="d-print-block">
+
+    <div>
+    <a class="sr-only sr-only-focusable" href="#maincontent">Ir para o conteúdo principal</a>
+</div><script src="https://edisciplinas.usp.br/lib/javascript.php/1780476748/lib/polyfills/polyfill.js"></script>
+<script src="https://edisciplinas.usp.br/theme/yui_combo.php?rollup/3.18.1/yui-moodlesimple-min.js"></script><script src="https://edisciplinas.usp.br/lib/javascript.php/1780476748/lib/javascript-static.js"></script>
+<script>
+//<![CDATA[
+document.body.className += ' jsenabled';
+//]]>
+</script>
+
+
+
+    <nav class="fixed-top navbar navbar-bootswatch navbar-expand moodle-has-zindex">
+    
+            <div data-region="drawer-toggle" class="d-inline-block mr-3">
+                <button aria-expanded="true" aria-controls="nav-drawer" type="button" class="btn nav-link float-sm-left mr-1 btn-light bg-gray" data-action="toggle-drawer" data-side="left" data-preference="drawer-open-nav">
+                    <i class="fa fa-bars"></i><span class="sr-only">Painel lateral</span>
+                </button>
+            </div>
+    
+            <a href="https://edisciplinas.usp.br/" class="navbar-brand has-logo" title="e-Disciplinas">
+                <img src="https://edisciplinas.usp.br/pluginfile.php/1/core_admin/logocompact/300x300/1780476748/logo-light%281%29.png" alt="e-Disciplinas">
+            </a>
+    
+            <ul class="navbar-nav d-none d-xl-flex">
+                <!-- custom_menu -->
+                <li class="dropdown nav-item">
+    <a class="dropdown-toggle nav-link" id="drop-down-6a1ffc97bbd7f6a1ffc97bacc54" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" href="#"  aria-controls="drop-down-menu-6a1ffc97bbd7f6a1ffc97bacc54">
+        Disciplinas »
+    </a>
+    <div class="dropdown-menu" role="menu" id="drop-down-menu-6a1ffc97bbd7f6a1ffc97bacc54" aria-labelledby="drop-down-6a1ffc97bbd7f6a1ffc97bacc54">
+                <a class="dropdown-item" role="menuitem" href="https://edisciplinas.usp.br/course/index.php?categoryid=9865"  >2026</a>
+                <a class="dropdown-item" role="menuitem" href="https://edisciplinas.usp.br/course/index.php?categoryid=9310"  >2025</a>
+                <a class="dropdown-item" role="menuitem" href="https://edisciplinas.usp.br/course/index.php?categoryid=8757"  >2024</a>
+                <a class="dropdown-item" role="menuitem" href="https://edisciplinas.usp.br/course/index.php?categoryid=8246"  >2023</a>
+                <a class="dropdown-item" role="menuitem" href="https://edisciplinas.usp.br/course/index.php?categoryid=7889"  >2022</a>
+                <a class="dropdown-item" role="menuitem" href="https://edisciplinas.usp.br/course/index.php?categoryid=7346"  >2021</a>
+                <a class="dropdown-item" role="menuitem" href="https://edisciplinas.usp.br/course/index.php?categoryid=6851"  >2020</a>
+                <a class="dropdown-item" role="menuitem" href="https://edisciplinas.usp.br/course/index.php?categoryid=6449"  >2019</a>
+                <a class="dropdown-item" role="menuitem" href="https://edisciplinas.usp.br/course/index.php?categoryid=6025"  >2018</a>
+                <a class="dropdown-item" role="menuitem" href="https://edisciplinas.usp.br/course/index.php?categoryid=6066"  >2017</a>
+                <a class="dropdown-item" role="menuitem" href="https://edisciplinas.usp.br/course/index.php?categoryid=3139"  >2016</a>
+                <a class="dropdown-item" role="menuitem" href="https://edisciplinas.usp.br/course/index.php?categoryid=1433"  >2015</a>
+                <a class="dropdown-item" role="menuitem" href="https://edisciplinas.usp.br/course/index.php?categoryid=960"  >2014</a>
+                <a class="dropdown-item" role="menuitem" href="https://edisciplinas.usp.br/course/index.php?categoryid=559"  >2013</a>
+                <a class="dropdown-item" role="menuitem" href="https://edisciplinas.usp.br/course/index.php?categoryid=230"  >2012</a>
+                <a class="dropdown-item" role="menuitem" href="https://edisciplinas.usp.br/course/index.php?categoryid=2930"  >AACCs/FFLCH</a>
+                <a class="dropdown-item" role="menuitem" href="https://edisciplinas.usp.br/course/index.php?categoryid=2520"  >Pró-Reitoria de Pós-Graduação</a>
+                <a class="dropdown-item" role="menuitem" href="https://edisciplinas.usp.br/course/index.php?categoryid=1"  >Outros</a>
+    </div>
+</li><li class="dropdown nav-item">
+    <a class="dropdown-toggle nav-link" id="drop-down-6a1ffc97bbeee6a1ffc97bacc55" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" href="#"  aria-controls="drop-down-menu-6a1ffc97bbeee6a1ffc97bacc55">
+        Suporte »
+    </a>
+    <div class="dropdown-menu" role="menu" id="drop-down-menu-6a1ffc97bbeee6a1ffc97bacc55" aria-labelledby="drop-down-6a1ffc97bbeee6a1ffc97bacc55">
+                <a class="dropdown-item" role="menuitem" href="https://docs.atp.usp.br/artigos/categoria/acesso/" target="_blank"  >Acesso</a>
+                <a class="dropdown-item" role="menuitem" href="https://docs.atp.usp.br/artigos/docentes/acesso-a-mais-funcionalidades/" target="_blank"  >Perfis</a>
+                <a class="dropdown-item" role="menuitem" href="https://docs.atp.usp.br/artigos/acesso/visitantes/ouvintes-e-visitantes/" target="_blank"  >Ouvintes</a>
+                <a class="dropdown-item" role="menuitem" href="https://docs.atp.usp.br/artigos/categoria/docentes/" target="_blank"  >Docentes</a>
+                <a class="dropdown-item" role="menuitem" href="https://docs.atp.usp.br/artigos/criacao-de-novos-ambientes-de-apoio-as-disciplinas/" target="_blank"  >Criação de Disciplinas da USP</a>
+                <a class="dropdown-item" role="menuitem" href="https://docs.atp.usp.br/" target="_blank"  >Documentação</a>
+                <a class="dropdown-item" role="menuitem" href="https://edisciplinas.usp.br/mod/page/view.php?id=12"  >HelpDesk e Contato</a>
+                <a class="dropdown-item" role="menuitem" href="https://edisciplinas.usp.br/mod/page/view.php?id=6"  >Guia de uso</a>
+                <a class="dropdown-item" role="menuitem" href="https://edisciplinas.usp.br/mod/page/view.php?id=5"  >Sobre</a>
+    </div>
+</li><li class="dropdown nav-item">
+    <a class="dropdown-toggle nav-link" id="drop-down-6a1ffc97bc0886a1ffc97bacc56" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" href="#" title="Idioma" aria-controls="drop-down-menu-6a1ffc97bc0886a1ffc97bacc56">
+        Português - Brasil ‎(pt_br)‎
+    </a>
+    <div class="dropdown-menu" role="menu" id="drop-down-menu-6a1ffc97bc0886a1ffc97bacc56" aria-labelledby="drop-down-6a1ffc97bc0886a1ffc97bacc56">
+                <a class="dropdown-item" role="menuitem" href="https://edisciplinas.usp.br/pluginfile.php/3252353/mod_resource/content/1/b_Swaroop_Byte_of_python.pdf?lang=de"  lang="de" >Deutsch ‎(de)‎</a>
+                <a class="dropdown-item" role="menuitem" href="https://edisciplinas.usp.br/pluginfile.php/3252353/mod_resource/content/1/b_Swaroop_Byte_of_python.pdf?lang=en"  lang="en" >English ‎(en)‎</a>
+                <a class="dropdown-item" role="menuitem" href="https://edisciplinas.usp.br/pluginfile.php/3252353/mod_resource/content/1/b_Swaroop_Byte_of_python.pdf?lang=es"  lang="es" >Español - Internacional ‎(es)‎</a>
+                <a class="dropdown-item" role="menuitem" href="https://edisciplinas.usp.br/pluginfile.php/3252353/mod_resource/content/1/b_Swaroop_Byte_of_python.pdf?lang=fr"  lang="fr" >Français ‎(fr)‎</a>
+                <a class="dropdown-item" role="menuitem" href="https://edisciplinas.usp.br/pluginfile.php/3252353/mod_resource/content/1/b_Swaroop_Byte_of_python.pdf?lang=it"  lang="it" >Italiano ‎(it)‎</a>
+                <a class="dropdown-item" role="menuitem" href="https://edisciplinas.usp.br/pluginfile.php/3252353/mod_resource/content/1/b_Swaroop_Byte_of_python.pdf?lang=pt_br"  >Português - Brasil ‎(pt_br)‎</a>
+    </div>
+</li>
+                <!-- page_heading_menu -->
+                
+            </ul>
+            <ul class="nav navbar-nav ml-auto">
+                <li class="d-none d-lg-block">
+                    <div id="searchinput-navbar-6a1ffc97bc5b36a1ffc97bacc57" class="simplesearchform">
+    <div class="collapse" id="searchform-navbar">
+        <form autocomplete="off" action="https://edisciplinas.usp.br/search/index.php" method="get" accept-charset="utf-8" class="mform d-flex flex-wrap align-items-center searchform-navbar">
+                <input type="hidden" name="context" value="1">
+            <div class="input-group">
+                <label for="searchinput-6a1ffc97bc5b36a1ffc97bacc57">
+                    <span class="sr-only">Buscar</span>
+                </label>
+                    <input type="text"
+                       id="searchinput-6a1ffc97bc5b36a1ffc97bacc57"
+                       class="form-control withclear"
+                       placeholder="Buscar"
+                       aria-label="Buscar"
+                       name="q"
+                       data-region="input"
+                       autocomplete="off"
+                    >
+                    <a class="btn btn-close"
+                        data-action="closesearch"
+                        data-toggle="collapse"
+                        href="#searchform-navbar"
+                        role="button"
+                    >
+                        <i class="icon fa fa-times fa-fw " aria-hidden="true"  ></i>
+                        <span class="sr-only">Fechar</span>
+                    </a>
+                <div class="input-group-append">
+                    <button type="submit" class="btn btn-submit" data-action="submit">
+                        <i class="icon fa fa-search fa-fw " aria-hidden="true"  ></i>
+                        <span class="sr-only">Buscar</span>
+                    </button>
+                </div>
+            </div>
+        </form>
+    </div>
+    <a
+        class="btn btn-open rounded-0 nav-link"
+        data-toggle="collapse"
+        data-action="opensearch"
+        href="#searchform-navbar"
+        role="button"
+        aria-expanded="false"
+        aria-controls="searchform-navbar"
+        title="Alternar entrada de pesquisa"
+    >
+        <i class="icon fa fa-search fa-fw " aria-hidden="true"  ></i>
+        <span class="sr-only">Alternar entrada de pesquisa</span>
+    </a>
+</div>
+                </li>
+                <!-- navbar_plugin_output -->
+                <li class="nav-item" style="display: inline-flex;">
+                    
+                </li>
+                <!-- user_menu -->
+                <li class="nav-item d-flex align-items-center">
+                    <a class="loggedoutacessar" href="https://edisciplinas.usp.br/auth/shibboleth" class="btn btn-custom btn-sm"><i class="fa fa-sign-in"></i> Acessar</a>
+                </li>
+            </ul>
+            <!-- search_box -->
+    </nav>
+    
+
+    <div id="page" class="container-fluid d-print-block">
+        <header id="page-header" class="row">
+    <div class="col-12 pt-3 pb-3">
+        <div class="card ">
+            <div class="card-body ">
+                <div class="d-flex">
+                    <div class="mr-auto">
+                    <div class="page-context-header d-flex align-items-center mb-2">
+    <div class="page-header-headings">
+        <h1 class="h2 mb-0"></h1>
+    </div>
+</div>
+                    </div>
+                </div>
+                <div class="d-flex flex-wrap">
+                    <div id="page-navbar">
+                        <nav aria-label="Barra de navegação">
+    <ol class="breadcrumb">
+                <li class="breadcrumb-item">
+                    <a href="https://edisciplinas.usp.br/"
+                        aria-current="page"
+                        
+                        
+                    >
+                        Início
+                    </a>
+                </li>
+        </ol>
+</nav>
+                    </div>
+                    <div class="ml-auto d-flex">
+                        
+                    </div>
+                    <div id="course-header">
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</header>
+
+        <div id="page-content" class="row   d-print-block">
+            <div id="region-main-box" class="region-main">
+                <section id="region-main" class="region-main-content" aria-label="Conteúdo">
+		    <span class="notifications" id="user-notifications"></span>
+                    <div role="main"><span id="maincontent"></span><div id="notice" class="box py-3 generalbox">Este curso está indisponível para estudantes</div><div class="continuebutton">
+    <form method="get" action="https://edisciplinas.usp.br/" >
+        <button type="submit" class="btn btn-primary"
+            id="single_button6a1ffc97bacc58"
+            
+            
+            >Continuar</button>
+    </form>
+</div></div>
+                    
+                    
+                </section>
+            </div>
+            <div id="nav-drawer" data-region="drawer" class="d-print-none moodle-has-zindex " aria-hidden="false" tabindex="-1">
+                <div class="columnleft blockcolumn ">
+                    <section data-region="blocks-column" class="hidden-print" aria-label="Blocos">
+                        
+    <div class="sidebar-shortcuts" id="sidebar-shortcuts">
+        <div class="sidebar-shortcuts-large" id="sidebar-shortcuts-large">
+            <a class="btn btn-purple" href="https://edisciplinas.usp.br" title="Página Inicial da Plataforma">
+                <i class="fa fa-home"></i>
+            </a>
+            <a class="btn btn-info" href="https://edisciplinas.usp.br/message/index.php" title="Centro de Mensagens">
+                <i class="fa fa-envelope"></i>
+            </a>
+            <a class="btn btn-warning" href="https://edisciplinas.usp.br/calendar/view.php?view=month" title="Calendário">
+                <i class="fa fa-calendar"></i>
+            </a>
+            <a class="btn btn-danger" href="https://edisciplinas.usp.br/user/files.php" title="Arquivos Privados">
+                <i class="fa fa-folder"></i>
+            </a>
+            <a class="btn btn-success" href="https://edisciplinas.usp.br/mod/page/view.php?id=12" title="Ajuda e Fale Conosco">
+                <i class="fa fa-question-circle"></i>
+            </a>
+        </div>
+    </div>
+                        <aside id="block-region-side-pre" class="block-region" data-blockregion="side-pre" data-droptarget="1" aria-labelledby="side-pre-block-region-heading"><h2 class="sr-only" id="side-pre-block-region-heading">Blocos</h2></aside>
+                    </section>
+                </div>
+            </div>
+
+            <div class="columnright blockcolumn ">
+                <section data-region="blocks-column" class="hidden-print" aria-label="Blocos">
+                    <aside id="block-region-side-post" class="block-region" data-blockregion="side-post" data-droptarget="1" aria-labelledby="side-post-block-region-heading"><h2 class="sr-only" id="side-post-block-region-heading">Blocos suplementares</h2></aside>
+                </section>
+            </div>
+        </div>
+    </div>
+    
+    
+    <footer id="page-footer" class="footer-popover bg-white">
+        <div data-region="footer-container-popover">
+            <button class="btn btn-icon bg-secondary icon-no-margin btn-footer-popover" data-action="footer-popover" aria-label="Mostrar rodapé">
+                <i class="icon fa fa-question fa-fw " aria-hidden="true"  ></i>
+            </button>
+        </div>
+        <div class="footer-content-popover container" data-region="footer-content-popover">
+            <div class="footer-section p-3 border-bottom">
+                <div class="logininfo">
+                    <div class="logininfo">Você acessou como visitante (<a href="https://edisciplinas.usp.br/login/index.php">Acessar</a>)</div>
+                </div>
+                <div class="tool_usertours-resettourcontainer">
+                </div>
+    
+                
+                <script>
+//<![CDATA[
+var require = {
+    baseUrl : 'https://edisciplinas.usp.br/lib/requirejs.php/1780476748/',
+    // We only support AMD modules with an explicit define() statement.
+    enforceDefine: true,
+    skipDataMain: true,
+    waitSeconds : 0,
+
+    paths: {
+        jquery: 'https://edisciplinas.usp.br/lib/javascript.php/1780476748/lib/jquery/jquery-3.7.1.min',
+        jqueryui: 'https://edisciplinas.usp.br/lib/javascript.php/1780476748/lib/jquery/ui-1.13.2/jquery-ui.min',
+        jqueryprivate: 'https://edisciplinas.usp.br/lib/javascript.php/1780476748/lib/requirejs/jquery-private'
+    },
+
+    // Custom jquery config map.
+    map: {
+      // '*' means all modules will get 'jqueryprivate'
+      // for their 'jquery' dependency.
+      '*': { jquery: 'jqueryprivate' },
+      // Stub module for 'process'. This is a workaround for a bug in MathJax (see MDL-60458).
+      '*': { process: 'core/first' },
+
+      // 'jquery-private' wants the real jQuery module
+      // though. If this line was not here, there would
+      // be an unresolvable cyclic dependency.
+      jqueryprivate: { jquery: 'jquery' }
+    }
+};
+
+//]]>
+</script>
+<script src="https://edisciplinas.usp.br/lib/javascript.php/1780476748/lib/requirejs/require.min.js"></script>
+<script>
+//<![CDATA[
+M.util.js_pending("core/first");
+require(['core/first'], function() {
+require(['core/prefetch'])
+;
+require(["media_videojs/loader"], function(loader) {
+    loader.setUp('pt-BR');
+});;
+M.util.js_pending('filter_glossary/autolinker'); require(['filter_glossary/autolinker'], function(amd) {amd.init(); M.util.js_complete('filter_glossary/autolinker');});;
+M.util.js_pending('filter_mathjaxloader/loader'); require(['filter_mathjaxloader/loader'], function(amd) {amd.configure({"mathjaxconfig":"MathJax.Hub.Config({\r\n    config: [\"Accessible.js\", \"Safe.js\"],\r\n    errorSettings: { message: [\"!\"] },\r\n    skipStartupTypeset: true,\r\n    messageStyle: \"none\",\r\n    tex2jax: { inlineMath: [['$','$'],['$$','$$'], ['\\\\(','\\\\)'],['@i','@i']], displayMath: [['@d','@d'],['\\\\[','\\\\]']] },\r\n    TeX: { extensions: [\"AMSmath.js\",\"AMSsymbols.js\",\"mhchem.js\",\"noErrors.js\",\"noUndefined.js\"] }\r\n});\r\n","lang":"pt-br"}); M.util.js_complete('filter_mathjaxloader/loader');});;
+
+require(['jquery', 'core/custom_interaction_events'], function($, CustomEvents) {
+    CustomEvents.define('#single_select6a1ffc97bacc53', [CustomEvents.events.accessibleChange]);
+    $('#single_select6a1ffc97bacc53').on(CustomEvents.events.accessibleChange, function() {
+        var ignore = $(this).find(':selected').attr('data-ignore');
+        if (typeof ignore === typeof undefined) {
+            $('#single_select_f6a1ffc97bacc52').submit();
+        }
+    });
+});
+;
+
+require(
+[
+    'jquery',
+],
+function(
+    $
+) {
+    var uniqid = "6a1ffc97bc5b36a1ffc97bacc57";
+    var container = $('#searchinput-navbar-' + uniqid);
+    var opensearch = container.find('[data-action="opensearch"]');
+    var input = container.find('[data-region="input"]');
+    var submit = container.find('[data-action="submit"]');
+
+    submit.on('click', function(e) {
+        if (input.val() === '') {
+            e.preventDefault();
+        }
+    });
+    container.on('hidden.bs.collapse', function() {
+        opensearch.removeClass('d-none');
+        input.val('');
+    });
+    container.on('show.bs.collapse', function() {
+        opensearch.addClass('d-none');
+    });
+    container.on('shown.bs.collapse', function() {
+        input.focus();
+    });
+});
+;
+
+require(['theme_boost/footer-popover'], function(FooterPopover) {
+    FooterPopover.init();
+});
+;
+
+    M.util.js_pending('theme_boost/loader');
+    require(['theme_boost/loader'], function() {
+    M.util.js_complete('theme_boost/loader');
+    });
+    M.util.js_pending('theme_boost/drawer');
+    require(['theme_boost/drawer'], function(mod) {
+    mod.init();
+    M.util.js_complete('theme_boost/drawer');
+    });
+;
+
+require(["jquery"], function($) {
+   $(document).ready(function(){
+        $("#page-site-index #unidades .resp-tab-item>a").on("click", function() {  $("#page-site-index #unidades .resp-tab-item.active").removeClass("active"); $(this).parent().addClass("active"); });
+        
+        // OFF - DEFAULT CENTER MOODLEMY BLOCKS
+        //$("#page-my-index #block-region-content .block .collapse").addClass("show");
+        $("#page-my-index #block-region-content .block .collapse").show();
+        
+        // SHOW ADD BLOCK DEFAULT
+        $(".block_adminblock .collapse").show();
+        $(".block_adminblock .collapse").on("click", function() {
+            $(this).show();
+        });
+        
+        // SHOW QUIZ-NAVIGATION DEFAULT
+        $("#mod_quiz_navblock .collapse").show();
+        $(".block_book_toc .collapse").show();
+        
+        //MOVE BLOCK_ADVANCED_NOTIFICATION TO PAGEHEADER
+        $(".block_advnotifications").appendTo("#page-header");
+        $(".block_advnotifications .collapse").show();
+        
+        //HIDDEN NAVDRAWER MOBILE WHEN OPEN
+        //bsContainerWidth = $("html").width();
+        //if (bsContainerWidth <= 768 && $("body.drawer-open-left").length == 1) {
+        //    //$("#nav-drawer").toggle();
+        //}
+        
+        // OPEN BLOCKS
+        var blocks = [];
+        $.each(blocks, function(index, obj) {
+           $(".block_"+obj.name+" .collapse").addClass("show"); 
+        });
+        
+        // SAVE BLOCKS
+        $(".block:has(.collapse)").on("shown.bs.collapse", function () {
+            var block = $(this).attr("data-block");
+            element = {name: block};
+            save_openblocks("add", element);            
+        });
+        $(".block:has(.collapse)").on("hidden.bs.collapse", function () {
+            var block = $(this).attr("data-block");
+            element = {name: block};
+            save_openblocks("remove", element);   
+        });
+        function save_openblocks(action, element) {
+            //Search in Array by BlockName
+            var index = blocks.findIndex(x => x.name === element.name);
+            if (index === -1) {
+                blocks.push(element);
+            } else if (action == "remove") { 
+                blocks.splice(index, 1);
+            } else {
+                blocks[index] = element;
+            }
+            M.util.set_user_preference("openblocks",JSON.stringify(blocks));
+        }
+    });
+});;
+M.util.js_pending('core/notification'); require(['core/notification'], function(amd) {amd.init(1, []); M.util.js_complete('core/notification');});;
+M.util.js_pending('core/log'); require(['core/log'], function(amd) {amd.setConfig({"level":"warn"}); M.util.js_complete('core/log');});;
+M.util.js_pending('core/page_global'); require(['core/page_global'], function(amd) {amd.init(); M.util.js_complete('core/page_global');});;
+M.util.js_pending('core/utility'); require(['core/utility'], function(amd) {M.util.js_complete('core/utility');});;
+M.util.js_pending('core/storage_validation'); require(['core/storage_validation'], function(amd) {amd.init(1352807260); M.util.js_complete('core/storage_validation');});
+    M.util.js_complete("core/first");
+});
+//]]>
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@2.7.9/MathJax.js?delayStartupUntil=configured"></script>
+<script>
+//<![CDATA[
+M.str = {"moodle":{"lastmodified":"\u00daltima atualiza\u00e7\u00e3o","name":"Nome","error":"Erro","info":"Informa\u00e7\u00e3o","yes":"Sim","no":"N\u00e3o","cancel":"Cancelar","confirm":"Confirmar","areyousure":"Voc\u00ea tem certeza?","closebuttontitle":"Fechar","unknownerror":"Erro desconhecido","file":"Arquivo","url":"URL \/ Link","collapseall":"Contrair tudo","expandall":"Expandir tudo"},"repository":{"type":"Tipo","size":"Tamanho","invalidjson":"palavra JSON inv\u00e1lida","nofilesattached":"Nenhum arquivo anexado","filepicker":"Seletor de arquivos","logout":"Sair","nofilesavailable":"Nenhum arquivo dispon\u00edvel","norepositoriesavailable":"Desculpe, nenhum dos seus reposit\u00f3rios atuais pode retornar arquivos no formato solicitado.","fileexistsdialogheader":"Arquivo existe","fileexistsdialog_editor":"Um arquivo com este nome j\u00e1 foi anexado ao texto que voc\u00ea est\u00e1 editando.","fileexistsdialog_filemanager":"Um arquivo com este nome j\u00e1 foi anexado","renameto":"Renomear para \"{$a}\"","referencesexist":"Existem {$a} links para esse arquivo","select":"Selecione"},"admin":{"confirmdeletecomments":"Voc\u00ea tem certeza que deseja excluir os coment\u00e1rios selecionado(s)?","confirmation":"Confirma\u00e7\u00e3o"},"debug":{"debuginfo":"Informa\u00e7\u00f5es de depura\u00e7\u00e3o","line":"Linha","stacktrace":"Rastreamento de pilha"},"langconfig":{"labelsep":":&nbsp;"}};
+//]]>
+</script>
+<script>
+//<![CDATA[
+(function() {M.util.help_popups.setup(Y);
+ M.util.js_pending('random6a1ffc97bacc59'); Y.on('domready', function() { M.util.js_complete("init");  M.util.js_complete('random6a1ffc97bacc59'); });
+})();
+//]]>
+</script>
+
+            </div>
+            <div class="footer-section p-3">
+                <div>Fornecido por <a href="https://moodle.com">Moodle</a></div>
+            </div>
+        </div>
+    
+        <div class="footer-content-debugging footer-dark bg-dark text-light">
+            <div class="container-fluid footer-dark-inner">
+                
+            </div>
+        </div>
+    </footer>
+</div>
+
+
+</body></html>
